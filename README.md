@@ -10,6 +10,7 @@ Dynamic Assignment Switching: Change which assignment to check with the copilot 
 
 DIRECTORY STRUCTURE
 
+```
 submission_reminder_{YourName}/
 ├── app/
 │   └── reminder.sh           # Main reminder application script
@@ -20,35 +21,35 @@ submission_reminder_{YourName}/
 ├── modules/
 │   └── functions.sh         # Helper functions for processing
 └── startup.sh               # Application entry point
-
+```
 
 INSTALLATION
 Download the Setup Script
 Download the create_environments.sh script into your working directory
 
 Make it Executable
-chmod +x create_environment.sh
+```chmod +x create_environment.sh```
 
 Run the Setup Script
-./create_environment.sh
+```./create_environment.sh```
 
 Enter your name when requested. 
 The script will create a directory submission_reminder_{YourName} containing all necessary files and subdirectories.
 
 Navigate to your Application
-cd submission_reminder_{YourName}
+```cd submission_reminder_{YourName}```
 
 USAGE
 Running the Application directly
 From within the application directory:
-./startup.sh
+```./startup.sh```
 
 
 Copilot Script(Change Assignments)
 
 In the parent directory (where copilot_shell_script.sh resides):
 
-./copilot_shell_script.sh 
+```./copilot_shell_script.sh ```
 
 The copilot will:
 Update the 'config.env' file with your assignment of choice
